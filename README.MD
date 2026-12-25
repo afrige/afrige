@@ -6,10 +6,6 @@
 
   <br><br>
 
-  <img src="https://raw.githubusercontent.com/afrige/afrige/main/assets/afrige-santa-circle.gif" width="115" alt="AFRIGE">
-
-  <br><br>
-
   <h2>❄️ AFRIGE ❄️</h2>
   <sub>✦ CHRISTMAS SPECIAL · DECEMBER 2026 ✦</sub>
 
@@ -75,8 +71,6 @@ Developer working on desktop applications, Minecraft projects, web experiences, 
     <td width="50%" valign="top">
       <h3>⛄ End Client</h3>
       Minecraft client and launcher.
-       <br><br>
-      <a href="still working on.. ↗</a>
     </td>
   </tr>
 </table>
@@ -87,13 +81,15 @@ Developer working on desktop applications, Minecraft projects, web experiences, 
   <img src="https://capsule-render.vercel.app/api?type=rect&color=24553A&height=3" width="100%" alt="">
 </div>
 
-## 📊 GITHUB STATISTICS
+## 📊 GITHUB ACTIVITY
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=afrige&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E8F5E9&text_color=B8C9BC&icon_color=BA3545" width="49%" alt="GitHub Statistics">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afrige&bg_color=0d1117&color=E8F5E9&line=BA3545&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph">
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afrige&layout=compact&hide_border=true&bg_color=0d1117&title_color=E8F5E9&text_color=B8C9BC" width="49%" alt="Top Languages">
+  <br><br>
+
+  <img src="https://streak-stats.demolab.com?user=afrige&theme=dark&background=0D1117&ring=BA3545&fire=BA3545&currStreakLabel=E8F5E9&hide_border=true" width="70%" alt="GitHub Contribution Streak">
 
 </div>
 
