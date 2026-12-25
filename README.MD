@@ -28,9 +28,9 @@
 
 | PROJECT | DESCRIPTION |
 |---|---|
-| **Kestrel Injector** | Injector project |
-| **LARP Client** | Custom client project |
-| **Stellic.cc** | Web design and development |
+| **Kestrel Injector** | minecraft mod that injects minecraft https://(kestrelstudios.xyz)|
+| **LARP Client** | remake of the larp client (https://visualclient.org) |
+| **Stellic.cc** | make your profile , in 1 minute (https://stellic.cc)|
 | **End Client** | Minecraft client and launcher |
 
 ## GITHUB STATS
