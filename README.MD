@@ -1,64 +1,48 @@
 # AFRIGE
 
-\<p align="center">
-&#x20; \<img src="./assets/afrige-santa-circle.gif" width="120" alt="AFRIGE profile picture">
-\</p>
-
-\<p align="center">
-&#x20; \<img src="./assets/afrige-banner-1920-night.gif" width="100%" alt="AFRIGE banner">
-\</p>
-
-\<p align="center">
-&#x20; \<b>DEVELOPER · BUILDER · CREATIVE MIND\</b>
-\</p>
-
-\<p align="center">
-&#x20; Building software, experimenting with technology, and turning ideas into reality.
-\</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/afrige/afrige/main/assets/afrige-santa-circle.gif" width="120" alt="AFRIGE PFP">
+  <br>
+  <img src="https://raw.githubusercontent.com/afrige/afrige/main/assets/afrige-banner-1920-night.gif" width="100%" alt="AFRIGE Banner">
+  <br>
+  **DEVELOPER · BUILDER · CREATIVE MIND**
+  <br>
+  Building software and turning ideas into reality.
+</div>
 
 ---
 
 ## ABOUT
 
-- Developer interested in software and web technologies.
-- Building desktop applications and custom tools.
-- Exploring AI, automation, and Minecraft development.
-- Always working on something new.
+- Building desktop applications and web projects.
+- Exploring AI, automation, and software development.
+- Working on custom clients, launchers, and tools.
 
 ## TECH STACK
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,nodejs,electron,rust,python,java,git,github,vscode,powershell,windows,linux,ubuntu](https://skillicons.dev/icons?i=html,css,js,nodejs,electron,rust,python,java,git,github,vscode,powershell,windows,linux,ubuntu)" alt="Technologies">
-\</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,electron,rust,python,java,git,github,vscode,powershell,windows,linux,ubuntu">
+</div>
 
 ## PROJECTS
 
-### Kestrel Injector
+| PROJECT | DESCRIPTION |
+|---|---|
+| **Kestrel Injector** | Injector project |
+| **LARP Client** | Custom client project |
+| **Stellic.cc** | Web design and development |
+| **End Client** | Minecraft client and launcher |
 
-A software project focused on injection technology.
+## GITHUB STATS
 
-### LARP Client
-
-A custom client project.
-
-### Stellic.cc
-
-A web project focused on design and development.
-
-### End Client
-
-A Minecraft client and launcher project.
-
----
-
-## GITHUB
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=afrige&show_icons=true&hide_border=true&theme=transparent&title_color=ffffff&text_color=999999&icon_color=ffffff](https://github-readme-stats.vercel.app/api?username=afrige\&show_icons=true\&hide_border=true\&theme=transparent\&title_color=ffffff\&text_color=999999\&icon_color=ffffff)" alt="GitHub statistics"> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=afrige&layout=compact&hide_border=true&theme=transparent&title_color=ffffff&text_color=999999](https://github-readme-stats.vercel.app/api/top-langs/?username=afrige\&layout=compact\&hide_border=true\&theme=transparent\&title_color=ffffff\&text_color=999999)" alt="Top languages"> \</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=afrige&show_icons=true&hide_border=true&theme=transparent">
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afrige&layout=compact&hide_border=true&theme=transparent">
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<sub>AFRIGE © 2026 · BUILT WITH CURIOSITY.\</sub>
-\</p>
+<div align="center">
+  <sub>AFRIGE © 2026</sub>
+</div>
