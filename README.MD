@@ -1,104 +1,35 @@
-<h1 align="center">AFRIGE</h1>
-
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/afrige/afrige/main/assets/afrige-banner-1920-night.gif" width="100%" alt="AFRIGE Christmas Banner">
+# afrige
 
-  <br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=888888&center=true&vCenter=true&width=480&lines=Building+XANIIII;Discord+bots+and+websites;Your+server.+Your+rules." alt="Building XANIIII, Discord bots and websites" />
 
-  <h2>❄️ AFRIGE ❄️</h2>
-  <sub>✦ CHRISTMAS SPECIAL · DECEMBER 2026 ✦</sub>
-
-  <br><br>
-
-  <img src="https://img.shields.io/badge/SEASON-WINTER-173D2B?style=for-the-badge&labelColor=781F32" alt="Winter">
-  <img src="https://img.shields.io/badge/LOCATION-EGYPT-173D2B?style=for-the-badge&labelColor=781F32" alt="Egypt">
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Discord.js](https://img.shields.io/badge/Discord.js-111111?style=for-the-badge&logo=discord&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-111111?style=for-the-badge&logo=sqlite&logoColor=white)
 
 </div>
 
-<br>
+---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=781F32&height=4" width="100%" alt="">
-</div>
+### XANIIII
 
-## 🎄 ABOUT
+A multipurpose Discord bot with a cinematic website. **Your server. Your rules.**
 
-Developer working on desktop applications, Minecraft projects, web experiences, and custom software.
+| Part | Status |
+| --- | --- |
+| Moderation commands | In progress |
+| Website with 3D scroll effects | In progress |
+| Utility, leveling, economy and fun | Planned |
+| Web dashboard | Planned |
 
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=24553A&height=3" width="100%" alt="">
-</div>
-
-## ✦ TECHNOLOGIES
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,electron,rust,python,java,git,github,vscode,powershell,windows,linux,ubuntu" alt="Technologies">
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=781F32&height=3" width="100%" alt="">
-</div>
-
-## 🎁 PROJECTS
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎄 Kestrel Injector</h3>
-      Minecraft mod injector.
-      <br><br>
-      <a href="https://kestrelstudios.xyz">VISIT WEBSITE ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>❄️ LARP Client</h3>
-      Remake of the LARP client.
-      <br><br>
-      <a href="https://visualclient.org">VISIT WEBSITE ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎁 Stellic.cc</h3>
-      Create your own profile in one minute.
-      <br><br>
-      <a href="https://stellic.cc">VISIT WEBSITE ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⛄ End Client</h3>
-      Minecraft client and launcher.
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=24553A&height=3" width="100%" alt="">
-</div>
-
-## 📊 GITHUB ACTIVITY
+---
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afrige&bg_color=0d1117&color=E8F5E9&line=BA3545&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph">
+Discord: `188ha`
 
-  <br><br>
+<sub>XANIIIIIIIIIIII</sub>
 
-  <img src="https://streak-stats.demolab.com?user=afrige&theme=dark&background=0D1117&ring=BA3545&fire=BA3545&currStreakLabel=E8F5E9&hide_border=true" width="70%" alt="GitHub Contribution Streak">
-
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=781F32&height=3" width="100%" alt="">
-  <br><br>
-  <sub>🎄 MERRY CHRISTMAS · AFRIGE © 2026 🎄</sub>
-  <br><br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=24553A&height=3" width="100%" alt="">
 </div>
