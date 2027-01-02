@@ -1,1 +1,1 @@
-<img src="https://neko.up.railway.app/counter/<your_id>" title="Profile views" height="20" />
+<img src="https://neko.up.railway.app/counter/afrige" title="Profile views" height="20" />
