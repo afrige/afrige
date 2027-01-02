@@ -1,1 +1,1 @@
-<img src="https://neko.up.railway.app/counter/afrige" title="Profile views" height="20" />
+https://neko.up.railway.app/create?id=afrige&password=larppls&github_only=false
